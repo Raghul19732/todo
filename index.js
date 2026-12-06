@@ -1,0 +1,1 @@
+console.log("Welcome to the git repository! This is the main entry point of the application. Make sure to check the documentation for setup instructions and usage guidelines.");
